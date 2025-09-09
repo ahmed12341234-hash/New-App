@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASAP for Architecture and Decoration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f0f4f8, #c8d3e6);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <div class="w-full max-w-2xl bg-white p-8 md:p-10 rounded-2xl shadow-xl border border-gray-200">
+        <!-- Header Section -->
+        <div class="flex flex-col items-center mb-6">
+            <!-- The logo has been updated with your uploaded image and the alt text has been changed. -->
+            <img src="uploaded:fulllogo_transparent.png-675b125b-2a25-489f-a71a-143f91496ead" alt="ASAP ACT BY ART Logo" class="w-24 h-24 mb-4 border-4 border-indigo-500 shadow-lg">
+            <h1 class="text-3xl font-bold text-center text-gray-800">ASAP for Architecture and Decoration</h1>
+            <p class="mt-2 text-xl italic font-semibold text-gray-600">ACT BY ART</p>
+            <p class="mt-4 text-center text-gray-500">
+                We are a dedicated team of professionals providing comprehensive construction, design, and maintenance services. Our commitment to quality and customer satisfaction ensures every project is a masterpiece.
+            </p>
+        </div>
+
+        <!-- Form and Action Buttons Container -->
+        <div id="app-container" class="flex flex-col items-center">
+            <form id="service-form" class="w-full">
+                <!-- User Information -->
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="col-span-2 md:col-span-1">
+                        <label for="fullName" class="block text-sm font-medium text-gray-700">Full Name / الاسم الكامل</label>
+                        <input type="text" id="fullName" name="fullName" class="mt-1 block w-full px-4 py-2 bg-gray-50 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 transition duration-150" required>
+                    </div>
+                    <div class="col-span-2 md:col-span-1">
+                        <label for="phoneNumber" class="block text-sm font-medium text-gray-700">Phone Number / رقم الهاتف</label>
+                        <input type="tel" id="phoneNumber" name="phoneNumber" class="mt-1 block w-full px-4 py-2 bg-gray-50 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 transition duration-150" required>
+                    </div>
+                    <div class="col-span-2">
+                        <label for="address" class="block text-sm font-medium text-gray-700">Address / العنوان</label>
+                        <input type="text" id="address" name="address" class="mt-1 block w-full px-4 py-2 bg-gray-50 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500 transition duration-150" required>
+                    </div>
+                </div>
+
+                <!-- Service Selection -->
+                <div class="mt-6">
+                    <h3 class="text-base font-semibold text-gray-700">Services Interested In (multiple choice) / الخدمات المهتم بها (اختيار متعدد)</h3>
+                    <div class="mt-4 grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <!-- Service Checkbox Items with Icons -->
+                        <label class="flex items-center p-3 rounded-lg border border-gray-300 bg-gray-50 cursor-pointer hover:bg-indigo-50 transition duration-150">
+                            <input type="checkbox" name="services" value="New Building Construction" class="form-checkbox text-indigo-600 rounded focus:ring-indigo-500">
+                            <i class="fas fa-building text-gray-500 mr-2"></i>
+                            <span class="ml-3 text-sm font-medium text-gray-700">New Building Construction / إنشاء مبنى جديد</span>
+                        </label>
+                        <label class="flex items-center p-3 rounded-lg border border-gray-300 bg-gray-50 cursor-pointer hover:bg-indigo-50 transition duration-150">
+                            <input type="checkbox" name="services" value="New House Construction" class="form-checkbox text-indigo-600 rounded focus:ring-indigo-500">
+                            <i class="fas fa-home text-gray-500 mr-2"></i>
+                            <span class="ml-3 text-sm font-medium text-gray-700">New House Construction / إنشاء منزل جديد</span>
+                        </label>
+                        <label class="flex items-center p-3 rounded-lg border border-gray-300 bg-gray-50 cursor-pointer hover:bg-indigo-50 transition duration-150">
+                            <input type="checkbox" name="services" value="Rehabilitation" class="form-checkbox text-indigo-600 rounded focus:ring-indigo-500">
+                            <i class="fas fa-hammer text-gray-500 mr-2"></i>
+                            <span class="ml-3 text-sm font-medium text-gray-700">Rehabilitation / إعادة تأهيل</span>
+                        </label>
+                        <label class="flex items-center p-3 rounded-lg border border-gray-300 bg-gray-50 cursor-pointer hover:bg-indigo-50 transition duration-150">
+                            <input type="checkbox" name="services" value="Interior Design & Decoration" class="form-checkbox text-indigo-600 rounded focus:ring-indigo-500">
+                            <i class="fas fa-couch text-gray-500 mr-2"></i>
+                            <span class="ml-3 text-sm font-medium text-gray-700">Interior Design & Decoration / التصميم الداخلي والديكور</span>
+                        </label>
+                        <label class="flex items-center p-3 rounded-lg border border-gray-300 bg-gray-50 cursor-pointer hover:bg-indigo-50 transition duration-150">
+                            <input type="checkbox" name="services" value="Maintenance Services" class="form-checkbox text-indigo-600 rounded focus:ring-indigo-500">
+                            <i class="fas fa-tools text-gray-500 mr-2"></i>
+                            <span class="ml-3 text-sm font-medium text-gray-700">Maintenance Services / خدمات الصيانة</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Form Buttons -->
+                <div class="mt-8 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <button type="submit" class="w-full sm:w-1/2 flex justify-center items-center py-3 px-6 border border-transparent rounded-lg shadow-sm text-base font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-150">
+                        Submit Request
+                    </button>
+                    <!-- The download button is initially hidden -->
+                    <button id="download-btn" type="button" class="hidden w-full sm:w-1/2 flex justify-center items-center py-3 px-6 border border-gray-300 rounded-lg shadow-sm text-base font-medium text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-150">
+                        Download Weekly Report
+                    </button>
+                </div>
+            </form>
+
+            <!-- Message Container -->
+            <div id="message-container" class="mt-6 w-full text-center"></div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK Scripts -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, getDocs, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Enable Firebase debug logging
+        setLogLevel('debug');
+
+        // Global variables for Firebase services
+        let app;
+        let auth;
+        let db;
+        let userId;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : {};
+
+        // === CHANGE THIS TO YOUR ADMIN USER ID ===
+        // This is a simple client-side check. For a more robust solution,
+        // you would use Firestore Security Rules and a backend check.
+        const ADMIN_USER_ID = "YOUR_ADMIN_USER_ID_HERE";
+        let isAdmin = false;
+
+        // UI elements
+        const form = document.getElementById('service-form');
+        const downloadBtn = document.getElementById('download-btn');
+        const messageContainer = document.getElementById('message-container');
+
+        // Function to show a message to the user
+        function showMessage(text, isError = false) {
+            messageContainer.textContent = text;
+            messageContainer.className = `mt-6 px-4 py-2 rounded-lg text-sm font-medium ${isError ? 'bg-red-100 text-red-700' : 'bg-green-100 text-green-700'}`;
+        }
+
+        // Initialize Firebase and authenticate user
+        async function initializeAppAndAuth() {
+            try {
+                if (!app) {
+                    app = initializeApp(firebaseConfig);
+                    auth = getAuth(app);
+                    db = getFirestore(app);
+                }
+
+                if (typeof __initial_auth_token !== 'undefined') {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                // Listen for authentication state changes
+                onAuthStateChanged(auth, (user) => {
+                    if (user) {
+                        userId = user.uid;
+                        isAdmin = userId === ADMIN_USER_ID;
+
+                        // Toggle the visibility of the download button based on admin status
+                        if (isAdmin) {
+                            downloadBtn.classList.remove('hidden');
+                            showMessage("Authentication successful. You are an admin.", false);
+                        } else {
+                            downloadBtn.classList.add('hidden');
+                            showMessage("Authentication successful. Ready to collect data.", false);
+                        }
+                    } else {
+                        showMessage("Authentication failed. Please try again.", true);
+                    }
+                });
+
+            } catch (error) {
+                showMessage(`Initialization or authentication failed: ${error.message}`, true);
+                console.error("Firebase initialization or authentication error:", error);
+            }
+        }
+
+        // Handle form submission
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            showMessage("Submitting data...", false);
+            
+            if (!userId) {
+                showMessage("User not authenticated. Please wait.", true);
+                return;
+            }
+
+            const formData = new FormData(form);
+            const fullName = formData.get('fullName');
+            const phoneNumber = formData.get('phoneNumber');
+            const address = formData.get('address');
+            const services = formData.getAll('services');
+            
+            const data = {
+                fullName,
+                phoneNumber,
+                address,
+                services: services.length > 0 ? services : ['No services selected'],
+                timestamp: new Date().toISOString()
+            };
+
+            // Save all requests to a shared public collection so admin can access them
+            const dataCollectionPath = `/artifacts/${appId}/public/data/service-requests`;
+
+            try {
+                await addDoc(collection(db, dataCollectionPath), data);
+                showMessage("Data submitted successfully!", false);
+                form.reset();
+            } catch (error) {
+                showMessage(`Error saving data: ${error.message}`, true);
+                console.error("Error adding document:", error);
+            }
+        });
+
+        // Function to convert data to CSV format
+        function convertToCsv(data) {
+            if (data.length === 0) return '';
+            
+            const headers = Object.keys(data[0]).join(',');
+            const rows = data.map(row => 
+                Object.values(row).map(value => {
+                    if (Array.isArray(value)) {
+                        return `"${value.join('; ')}"`;
+                    }
+                    if (typeof value === 'string' && value.includes(',')) {
+                        return `"${value}"`;
+                    }
+                    return value;
+                }).join(',')
+            );
+            return `${headers}\n${rows.join('\n')}`;
+        }
+
+        // Handle data download
+        downloadBtn.addEventListener('click', async () => {
+            showMessage("Fetching data for export...", false);
+            
+            // Only admin can proceed with download
+            if (!isAdmin) {
+                showMessage("You do not have permission to download this report.", true);
+                return;
+            }
+
+            // Path to the shared public collection
+            const dataCollectionPath = `/artifacts/${appId}/public/data/service-requests`;
+
+            try {
+                const querySnapshot = await getDocs(collection(db, dataCollectionPath));
+                const requests = [];
+                querySnapshot.forEach((doc) => {
+                    requests.push(doc.data());
+                });
+
+                if (requests.length === 0) {
+                    showMessage("No data to export.", true);
+                    return;
+                }
+
+                const csvContent = convertToCsv(requests);
+                const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+                const url = URL.createObjectURL(blob);
+                
+                const link = document.createElement('a');
+                link.setAttribute('href', url);
+                link.setAttribute('download', `weekly_report_${new Date().toISOString().slice(0, 10)}.csv`);
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                showMessage("Data exported successfully!", false);
+            } catch (error) {
+                showMessage(`Error exporting data: ${error.message}`, true);
+                console.error("Error fetching documents for export:", error);
+            }
+        });
+
+        // Initial app setup
+        initializeAppAndAuth();
+    </script>
+</body>
+</html>
